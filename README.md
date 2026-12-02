@@ -27,6 +27,8 @@ Since WordHunt uses vanilla PHP, setting it up is incredibly easy.
 3. Open your browser and navigate to `http://localhost/wordhunt`.
 
 ## 🎮 How to Play
+<img width="809" height="783" alt="image" src="https://github.com/user-attachments/assets/8b593dc6-0ebf-4a6b-b91a-92d11f5018c1" />
+
 1. **Create a Game:** Enter 10-15 words (one per line), select a timer duration, and hit Create. You will be given a 6-letter Game Code.
 2. **Join a Game:** Other players visit the site, enter the Game Code, choose an avatar and name, and wait in the lobby.
 3. **Start:** The Game Master starts the game. Players finds the word on the grid by selecting the first and last letter of it.
